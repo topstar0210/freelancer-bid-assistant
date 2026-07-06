@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Freelancer Bid Assistant",
+  "version": "0.1.0",
+  "description": "Generate Freelancer.com bid drafts from project pages.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["https://www.freelancer.com/*", "http://localhost:4000/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Bid Assistant"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.freelancer.com/projects/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

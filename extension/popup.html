@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Bid Assistant</title>
+  <style>
+    body { font-family: Arial, sans-serif; width: 360px; padding: 12px; }
+    label { font-weight: 600; display: block; margin-top: 10px; }
+    input, textarea, button { width: 100%; box-sizing: border-box; margin-top: 6px; }
+    textarea { min-height: 120px; }
+    button { padding: 9px; cursor: pointer; }
+    .small { font-size: 12px; color: #666; }
+  </style>
+</head>
+<body>
+  <h3>Freelancer Bid Assistant</h3>
+  <p class="small">Generate a proposal draft, review it, then paste/fill manually.</p>
+
+  <label>Bid amount</label>
+  <input id="amount" placeholder="Example: $250" />
+
+  <label>Timeline</label>
+  <input id="timeline" placeholder="Example: 5 days" />
+
+  <button id="generate">Generate bid</button>
+
+  <label>Generated proposal</label>
+  <textarea id="proposal"></textarea>
+
+  <button id="copy">Copy proposal</button>
+  <button id="fill">Fill into page</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>
